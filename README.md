@@ -16,3 +16,9 @@ PHP, MySQL, HTML, CSS, XAMPP
 1. Install XAMPP and put the project in htdocs
 2. Create a MySQL database and add your own credentials in a config file
 3. Open localhost in your browser
+
+
+## Screenshots
+![Home](home.png)
+![Dashboard](dashboard.png)
+![Opportunities](opportunities.png)
